@@ -44,6 +44,6 @@ public class BookController {
     @DeleteMapping("/{id}")
     public ResponseEntity<String> deleteById(@PathVariable Integer id){
         bookService.deleteById(id);
-        return ResponseEntity.ok("Book Deleted Sucessfully");
+        return ResponseEntity.ok("Book Deleted");
     }
 }
