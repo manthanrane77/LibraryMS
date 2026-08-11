@@ -1,0 +1,33 @@
+import "../Styles/Dashboard.css";
+
+
+
+function   Dashboard() {
+    return(
+        <>
+        <div className="dashboard">
+            <h1>Dashboard</h1>
+
+            <p>Welcome to the Library Management</p>
+            <div className="cards">
+                <div className="card">
+                    <h2>120</h2>
+                    <p>Books</p>
+                </div>
+                <div className="card">
+                    <h2>57</h2>
+                    <p>Members</p>
+                </div>
+                <div className="card">
+                    <h2>30</h2>
+                    <p>Issued Books</p>
+                </div>
+            </div>
+            
+        </div>
+       
+        </>
+    );
+}
+
+export default Dashboard;

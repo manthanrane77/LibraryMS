@@ -1,0 +1,6 @@
+.DS_Store
+.idea/
+.vscode/
+target/
+node_modules/
+*.log

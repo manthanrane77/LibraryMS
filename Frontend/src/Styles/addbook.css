@@ -1,0 +1,182 @@
+/* =========================
+   Add Book Page
+========================= */
+
+.add-book-page {
+  padding: 40px;
+  min-height: calc(100vh - 80px);
+  background-color: #f5f7fb;
+}
+
+
+/* Header */
+
+.add-book-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.add-book-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #1e293b;
+}
+
+.add-book-header p {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 16px;
+}
+
+
+/* Form */
+
+.add-book-form {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 35px;
+
+  background-color: white;
+
+  border-radius: 10px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  box-sizing: border-box;
+}
+
+
+/* Form Field */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.form-field label {
+  margin-bottom: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #1e293b;
+}
+
+
+/* Input */
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+
+  padding: 12px 14px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.2s;
+}
+
+
+/* Focus */
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: #2864e8;
+
+  box-shadow: 0 0 0 2px rgba(40, 100, 232, 0.1);
+}
+
+
+/* Placeholder */
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* Publication Year + Quantity */
+
+.form-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 25px;
+}
+
+
+/* Description */
+
+.description-field textarea {
+  resize: vertical;
+
+  min-height: 120px;
+}
+
+
+/* Button */
+
+.button-container {
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 10px;
+}
+
+.add-book-button {
+  background-color: #2864e8;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 45px;
+
+  border-radius: 6px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.add-book-button:hover {
+  background-color: #1d4fc2;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+  .add-book-page {
+    padding: 20px;
+  }
+
+  .add-book-form {
+    padding: 25px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+
+    gap: 0;
+  }
+
+}
