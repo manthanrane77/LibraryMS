@@ -12,10 +12,10 @@ function Navbar(){
       
       <ul className="nav-Links">
       <li><NavLink to="/">Home</NavLink> </li>
-      <li>Books</li>
-      <li>Members</li>
-      <li>Issued Book</li>
-      <li>Login</li></ul>
+      <li><NavLink to="/books">Books</NavLink></li>
+      <li><NavLink to="/members">Member</NavLink></li>
+      <li><NavLink to="/issuebook">Issue Book</NavLink></li>
+      <li><NavLink to="/login">Login</NavLink></li></ul>
     </nav>
     
 
