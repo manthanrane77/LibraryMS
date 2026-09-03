@@ -1,0 +1,166 @@
+.login-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #f1f5f9;
+}
+
+
+.login-card {
+    width: 400px;
+
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+    box-sizing: border-box;
+
+    text-align: center;
+}
+
+
+.login-card h1 {
+    color: #2563eb;
+
+    font-size: 32px;
+
+    margin-bottom: 10px;
+}
+
+
+.login-card h2 {
+    margin-bottom: 8px;
+
+    color: #1e293b;
+}
+
+
+.login-description {
+    color: #64748b;
+
+    margin-bottom: 30px;
+}
+
+
+.form-group {
+    text-align: left;
+
+    margin-bottom: 20px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #1e293b;
+
+    font-weight: 600;
+}
+
+
+.form-group input {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 6px;
+
+    box-sizing: border-box;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+
+.form-group input:focus {
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+
+.forgot-password {
+    text-align: right;
+
+    margin-bottom: 20px;
+}
+
+
+.forgot-password a {
+    color: #2563eb;
+
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+
+.login-card button {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.login-card button:hover {
+    background-color: #1d4ed8;
+}
+
+
+.signup-section {
+    margin-top: 25px;
+}
+
+
+.signup-section p {
+    display: inline;
+
+    color: #64748b;
+
+    margin-right: 5px;
+}
+
+
+.signup-section a {
+    color: #2563eb;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+.signup-section a:hover {
+    text-decoration: underline;
+}
