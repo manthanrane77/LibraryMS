@@ -1,6 +1,11 @@
 .MainContent {
-  flex: 1;
-  padding: 3px;
-  
+    margin-left: 220px;
+    margin-top: 70px;
 
+    width: calc(100% - 220px);
+    height: calc(100vh - 70px);
+
+    overflow-y: auto;
+
+    box-sizing: border-box;
 }

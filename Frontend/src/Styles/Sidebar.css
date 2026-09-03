@@ -1,11 +1,14 @@
-.Sidebar{
+.Sidebar {
     width: 220px;
     height: calc(100vh - 70px);
+    position: fixed;
+    left: 0;
+    top: 70px;
     background-color: #1e293b;
     color: white;
     padding: 20px;
+    box-sizing: border-box;
 }
-
 .Sidebar h3 {
     margin-bottom: 50px;
     color: white;

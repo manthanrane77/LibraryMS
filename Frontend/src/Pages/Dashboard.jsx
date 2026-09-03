@@ -1,6 +1,6 @@
 
 import Button from "../Component/Button";
-import "../Styles/dashboard.css";
+import "../Styles/Dashboard.css";
 
 function   Dashboard() {
     return(
@@ -8,9 +8,9 @@ function   Dashboard() {
             <div>
                 <>
         <div className="dashboard">
-            <h1>Dashboard</h1>
+            <h1 className="upper">Dashboard</h1>
 
-            <p>Welcome to the Library Management</p>
+            <p  className="upper"> Welcome to the Library Management</p>
             <div className="cards">
                 <div className="card">
                     <h2>120</h2>
