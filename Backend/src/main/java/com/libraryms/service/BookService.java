@@ -4,7 +4,7 @@ import com.libraryms.entity.Book;
 import com.libraryms.repository.BookRepository;
 import org.springframework.stereotype.Service;
 import java.util.*;
-import java.lang.*;;
+import java.lang.RuntimeException;
 
 @Service
 public class BookService {

@@ -8,8 +8,6 @@ public class LibrarymsBackendApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(
-            LibrarymsBackendApplication.class,
-            args
-        );
+            LibrarymsBackendApplication.class,args);
     }
 }
