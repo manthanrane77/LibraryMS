@@ -7,6 +7,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.bind.annotation.PostMapping;
+import java.util.Map;
 
 import com.libraryms.entity.User;
 @RestController
@@ -22,6 +23,14 @@ public class AuthController {
     @PostMapping("/signup")
     public ResponseEntity<User> signup(@RequestBody User user){
         return ResponseEntity.ok(authService.signup(user));
+    }
+
+    @PostMapping("/login")
+    public ResponseEntity<User> login(@RequestBody Map<String, String> loginRequest){
+        String email=loginRequest.get("email");
+        String password=loginRequest.get("password");
+
+        return ResponseEntity.ok(authService.login(email, password));
     }
 
 }
